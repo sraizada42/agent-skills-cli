@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { agentsSupporting, getAllAgentDiscoveryPaths, getInstallPath } from '../src/cli/agents.js';
 
 describe('skill agents', () => {
-    it('installs and discovers Rovo Dev CLI skills at project and user scope', () => {
+    it('registers project and user paths for Rovo Dev CLI skill installation and discovery', () => {
         const projectDir = '.rovodev/skills';
         const globalDir = `${homedir()}/.rovodev/skills`;
 

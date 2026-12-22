@@ -312,6 +312,12 @@ export const AGENTS: Record<string, AgentConfig> = {
         projectDir: '.ruler/skills',
         globalDir: `${home}/.ruler/skills`,
     },
+    'rovodev': {
+        name: 'rovodev',
+        displayName: 'Rovo Dev CLI',
+        projectDir: '.rovodev/skills',
+        globalDir: `${home}/.rovodev/skills`,
+    },
 };
 
 /** Helper to get install path */
